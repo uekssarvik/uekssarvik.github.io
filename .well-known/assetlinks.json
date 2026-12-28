@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.aistudio.manhunt.qvrktp",
+      "sha256_cert_fingerprints": [
+        "D7:91:4D:DE:72:47:BC:94:F8:9E:9B:44:D3:50:B3:C0:FB:13:2A:BD:AE:69:4A:E2:56:D9:B8:1A:44:15:FA:73"
+      ]
+    }
+  }
+]
